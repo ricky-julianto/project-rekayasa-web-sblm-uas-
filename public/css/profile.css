@@ -1,0 +1,129 @@
+.hollow-profile {
+    background: #898989;
+    color: #202329;
+    font-family: Arial, sans-serif;
+}
+
+.hollow-hero {
+    padding: 35px 0 45px;
+}
+
+.hollow-logo {
+    width: 500px;
+    height: auto;
+    margin-bottom: 15px;
+}
+
+.hollow-hero h1 {
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.hollow-hero p {
+    margin-bottom: 0;
+}
+
+.hollow-about {
+    padding: 35px 0 60px;
+}
+
+.about-intro {
+    max-width: 950px;
+    margin-bottom: 40px;
+}
+
+.hollow-about h2 {
+    font-size: 28px;
+    margin-bottom: 18px;
+}
+
+.hollow-about p,
+.hollow-about li {
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.about-intro p {
+    margin-bottom: 14px;
+}
+
+.company-info {
+    margin-top: 0;
+}
+
+.company-info > div {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.company-info p {
+    margin-bottom: 12px;
+}
+
+.company-info ul {
+    padding-left: 22px;
+    margin-bottom: 0;
+}
+
+.company-info li {
+    margin-bottom: 5px;
+}
+
+.mission-title {
+    margin-top: 25px;
+}
+
+.brand-history {
+    margin-top: 35px;
+    margin-bottom: 45px;
+}
+
+.company-section {
+    border-top: 3px solid #040404;
+    padding-top: 30px;
+    margin-top: 20px;
+}
+
+.company-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 25px;
+}
+
+.company-item {
+    flex: 1;
+}
+
+.company-item strong {
+    display: block;
+    margin-bottom: 10px;
+}
+
+.company-item p {
+    margin: 0;
+}
+
+@media (max-width: 767px) {
+    .hollow-logo {
+        width: 160px;
+    }
+
+    .hollow-hero h1 {
+        font-size: 34px;
+    }
+
+    .hollow-about {
+        padding: 25px 0 40px;
+    }
+
+    .hollow-about h2 {
+        font-size: 24px;
+    }
+
+    .company-info > div {
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+}

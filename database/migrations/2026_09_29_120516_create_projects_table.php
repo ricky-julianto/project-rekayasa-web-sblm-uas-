@@ -15,7 +15,6 @@ return new class extends Migration
             $table->id();
             $table->string('title')->nullable();
             $table->text('description')->nullable();
-            $table->string('teknologi')->nullable();
             $table->text('image')->nullable();
             $table->string('status')->default('Selesai');
             $table->timestamps();
